@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "api": {
+      "serverUrl": "https://sticker-maker.plugins.monipix.com/mcp"
+    }
+  }
+}

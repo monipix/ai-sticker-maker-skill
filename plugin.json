@@ -1,0 +1,18 @@
+{
+  "name": "monipix-sticker-maker",
+  "displayName": "Monipix: Sticker Maker",
+  "version": "1.0.0",
+  "description": "Design custom die-cut vinyl, kawaii, holographic, 3D clay, and retro stickers from text or uploaded photos using Monipix.",
+  "author": {
+    "name": "Monipix",
+    "url": "https://monipix.com"
+  },
+  "homepage": "https://monipix.com/",
+  "repository": "https://github.com/monipix/ai-sticker-maker-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Create a kawaii chibi corgi drinking boba die-cut vinyl sticker with a white border",
+    "Quote how many credits it costs to create 2 retro patch coffee stickers",
+    "Turn my uploaded pet photo into a 3D clay sticker with caption 'GOOD BOY'"
+  ]
+}
